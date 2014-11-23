@@ -1,10 +1,16 @@
 Here are some things that are probably important to do before developing for this project:
-
-- know how to program in whatever language(s) we end up using (probably C and/or Python)
-- be familiar with at least one terminal (command-line) text editor
-    - popular ones include vim, emacs, and nano
-    - `cat >filename` is not an editor
-- be proficient with some editor
-- know what a shell is
-- know how to use `bash` (including keyboard commands like ctrl-a, ctrl-d, and ctrl-w)
-- understand why style guides are both largely arbitrary and very important
+- Know how to program in whatever language(s) we end up using (probably C and/or Python).
+- Be familiar with at least one terminal (command-line) text editor.
+    - Popular ones include `vim`, `emacs`, and `nano`.
+    - `cat >filename` is not an editor.
+- Be proficient with some editor
+- Know what a shell is.
+- Know how to use `bash` or a similar shell.
+    - [This generic shell tutorial](http://linuxcommand.org/lts0010.php) seems decent.
+    - Read [this `readline` documentation] to learn how to move the cursor more efficiently. It sounds silly, but trust me—it will make your life much more pleasant.
+- Understand why style guides are both largely arbitrary and very important.
+- know what version control is.
+- Know how to use Git, especially its command-line interface.
+    - [The *Pro Git* book (available for free online)](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) is pretty good.
+    - If (like me) you learn best from pictures, `qgit` provides a graphical tree view of a repo's commit history.
+    - Reading about Git is no substitute for experience.
