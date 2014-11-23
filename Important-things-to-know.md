@@ -6,7 +6,7 @@ Here are some things that are probably important to do before developing for thi
 - Be proficient with some editor
 - Know what a shell is.
 - Know how to use `bash` or a similar shell.
-    - [This generic shell tutorial](http://linuxcommand.org/lts0010.php) seems decent.
+    - [This tutorial](http://linuxcommand.org/lts0010.php) seems decent.
     - Read [this `readline` documentation] to learn how to move the cursor more efficiently. It sounds silly, but trust me—it will make your life much more pleasant.
 - Understand why style guides are both largely arbitrary and very important.
 - know what version control is.
