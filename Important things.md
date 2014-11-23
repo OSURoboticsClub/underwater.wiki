@@ -8,7 +8,7 @@ Here are some things that are probably important to do before developing for thi
     - [This tutorial](http://linuxcommand.org/lts0010.php) seems decent.
     - Read [this `readline` documentation](http://cnswww.cns.cwru.edu/php/chet/readline/rluserman.html) to learn how to move the cursor more efficiently. It sounds silly, but trust me—it will change your life.
 - Understand why style guides are both largely arbitrary and very important.
-- know what version control is.
+- Know what version control is.
 - Know how to use Git, especially its command-line interface.
     - [The *Pro Git* book (available for free online)](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) is pretty good.
     - If (like me) you learn best from pictures, `qgit` provides a graphical tree view of a repo's commit history.
