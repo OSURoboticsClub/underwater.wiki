@@ -4,7 +4,7 @@ Here are some things that are probably important to do before developing for thi
 - Be familiar with at least one terminal (command-line) text editor.
     - Popular ones include `vim`, `emacs`, and `nano`.
     - `cat >filename` is not an editor.
-- Be proficient with some editor
+- Be proficient with some editor.
 - Know how to use `bash` or a similar shell.
     - [This tutorial](http://linuxcommand.org/lts0010.php) seems decent.
     - Read [this `readline` documentation](http://cnswww.cns.cwru.edu/php/chet/readline/rluserman.html) to learn how to move the cursor more efficiently. It sounds silly, but trust me—it will change your life.
