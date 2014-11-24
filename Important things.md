@@ -1,4 +1,5 @@
 Here are some things that are probably important to do before developing for this project:
+- Be familiar enough with Linux that you can be productive while using it.
 - Know how to program in whatever language(s) we end up using (probably C and/or Python).
 - Be familiar with at least one terminal (command-line) text editor.
     - Popular ones include `vim`, `emacs`, and `nano`.
