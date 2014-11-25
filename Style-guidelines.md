@@ -8,5 +8,5 @@
 - Use four spaces per indentation level.
 - Use the type of quotes that requires the least number of backslashes.
     - `'"Fine," she said.'`, not `"\"Fine,\", she said"`
-    - `"'Hello' is a strange word"`, not `'\'Hello\' is a strange word'`.
+    - `"'Hello' is a strange word."`, not `'\'Hello\' is a strange word.'`.
 - All else being equal, use single quotes.
