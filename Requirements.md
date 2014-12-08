@@ -1,3 +1,3 @@
-- When pressed, the kill switch disables thrusters until they're manually re-enabled.
+- When pressed, the kill switch disables thrusters until they're re-enabled by a human.
 - If the computer restarts in a non-clean way, it attempts to continue where it left off.
 - If the microcontroller restarts in a non-clean way, it does nothing until instructed otherwise.
