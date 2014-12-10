@@ -6,6 +6,7 @@
 
 - Follow [K&R style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style).
 - Use four spaces per indentation level.
+- Use `warn()` or `warnx()` for error messages.
 
 ###Python
 
