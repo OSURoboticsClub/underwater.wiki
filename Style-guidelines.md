@@ -7,7 +7,7 @@
 - Follow [K&R style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style).
 - Use four spaces per indentation level.
 - Use `warn()` or `warnx()` for error messages.
-- If a function can fail, ***always*** check for failure unless in the process of uncleanly terminating the program. "I'll fix it later" is not an excuse. You *will* forget to fix it. Get it right the first time.
+- If a function can fail, ***always*** check for failure unless the program is about to terminate uncleanly anyway. "I'll fix it later" is not an excuse. You *will* forget to fix it. Get it right the first time.
 
 ###Python
 
