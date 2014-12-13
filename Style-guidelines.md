@@ -19,7 +19,8 @@
 - All else being equal, use single quotes.
 - Use `from __future__ import unicode_literals`. Use `str` or `bytearray` objects to store bytestrings and `unicode` objects to store regular strings. If you don't know what this means, find out. It's important.
 
-###Git commit messages
+###Git
 
-- Try to keep them 50 chars or shorter.
+- Branch names should look like "drkitty-bugfix", where "drkitty" is your username and "bugfix" is the topic or purpose of your branch.
+- Commit messages should be 50 chars or shorter. This is not a hard limit.
 - Merge commit messages should look like "Merge drkitty-bugfix" or "Merge drkitty-bugfix (#13)" where "drkitty-bugfix" is the branch name and 13 is the pull request number.
