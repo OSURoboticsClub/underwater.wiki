@@ -1,6 +1,7 @@
 ###All languages
 
 - Use Unix line endings (NL).
+- Be professional. Avoid profanity.
 
 ###C
 
