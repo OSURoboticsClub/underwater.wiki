@@ -1,0 +1,3 @@
+- [IMU](http://www.adafruit.com/product/1714)
+- [flow meter](http://www.adafruit.com/products/828)
+- [ultrasonic rangefinder](http://www.maxbotix.com/Ultrasonic_Sensors/MB7363.htm)
