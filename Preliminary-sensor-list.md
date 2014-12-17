@@ -4,7 +4,7 @@ From the brainstorming session during the first or second meeting:
 - actuator position sensor
 - sonar
 - IMU
-- laser
+- laser rangefinder
 - flow rate sensor
 - pressure sensor
 - motor encoder
