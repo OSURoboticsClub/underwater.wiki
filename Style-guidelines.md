@@ -10,6 +10,19 @@
 - Use `warn()` or `warnx()` to print error messages. It's not very portable, but at this point we're not concerned with portability.
 - `goto` is not forbidden, but consider other options first.
 - If a function can fail, ***always*** check for failure unless the program is about to terminate uncleanly anyway. "I'll fix it later" is not an excuse. You *will* forget to fix it. Get it right the first time.
+- Indent `switch` statements like this:
+
+    ```c
+    switch (x) {
+    case A:
+        thing1();
+    case B:
+        thing2();
+        break;
+    default:
+        thing3();
+}
+    ```
 
 ###Python
 
