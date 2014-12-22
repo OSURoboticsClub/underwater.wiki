@@ -21,7 +21,7 @@
         break;
     default:
         thing3();
-}
+    }
     ```
 
 ###Python
