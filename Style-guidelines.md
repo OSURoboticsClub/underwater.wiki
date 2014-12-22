@@ -24,7 +24,7 @@
     }
     ```
 
-###Python
+###Python 2
 
 - Follow [PEP8](https://www.python.org/dev/peps/pep-0008).
 - Use four spaces per indentation level.
