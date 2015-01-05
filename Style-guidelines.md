@@ -11,7 +11,8 @@
     1. feature test macro definitions
     2. local includes
     3. system includes
-    4. code
+    4. other macro definitions
+    5. code
 - `goto` is not forbidden, but consider other options first.
 - If a function can fail, ***always*** check for failure unless the program is about to terminate uncleanly anyway. "I'll fix it later" is not an excuse. You *will* forget to fix it. Get it right the first time.
 - Indent `switch` statements like this:
