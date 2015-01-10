@@ -2,7 +2,7 @@
 
 From the brainstorming session during the first or second meeting:
 - camera
-    - detect object
+    - object detection
         - shape
         - color
         - angle (?)
@@ -10,6 +10,8 @@ From the brainstorming session during the first or second meeting:
 - contact sensor
 - actuator position sensor
 - sonar
+    - distance to object (?) or wall
+    - depth (?)
 - IMU
     - use dead reckoning to keep track of displacement
 - laser rangefinder
